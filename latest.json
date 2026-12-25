@@ -1,0 +1,7 @@
+{
+  "version": "1.0.3",
+  "notes": "Update from your phone: Check for update and Install from a file on the settings page.",
+  "app": "https://raw.githubusercontent.com/GymboTek/StockDisplay-firmware/main/StockDisplay-app-1.0.3.bin",
+  "size": 2027472,
+  "sha256": "1db7296dfe817b99cbef9754fa9dfabe1497553ba4a7add203fa6b42b4be4550"
+}
